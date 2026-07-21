@@ -1,5 +1,3 @@
-# apex-grid
-APEX GRID is a high-performance, Awwwards-grade autonomic AI agent grid orchestration platform. Designed on a Swiss-Brutalist editorial grid system, it serves as a high-end showcase for cognitive agent compute pipelines and secure node clusters.
 # APEX // GRID
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
@@ -67,14 +65,133 @@ The design features deep obsidian black backdrops (`#09090b`), ivory white text 
 
 ---
 
-✍️ Credits
-Designed & Developed by Shani Kumar
+## 📁 Folder Structure
 
-Email: 
-shanisaw747@gmail.com
-GitHub: https://github.com/shanikumar13
-📄 License
-This project is licensed under the MIT License. See 
-LICENSE
- for details.
- 
+```
+Awwwards-Startup/
+├── public/                  # Static assets
+│   ├── favicon.ico
+│   ├── project1.jpg         # Abstract 3D WebGL render
+│   ├── project2.jpg         # Abstract Liquid metallic sphere
+│   ├── project3.jpg         # Abstract Data graphs grid
+│   └── project4.jpg         # Abstract Spatial environment
+├── src/
+│   ├── app/                 # Next.js App Router
+│   │   ├── globals.css      # Theme variables, custom scrollbars, and grid textures
+│   │   ├── layout.tsx       # Space Grotesk / Space Mono Font loaders & SEO Head
+│   │   └── page.tsx         # Main page sections registry
+│   ├── utils/
+│   │   └── sound.ts         # Programmatic sound-effects synths
+│   └── components/          # Reusable UI elements
+│       ├── SmoothScroll.tsx # Lenis smooth scroll
+│       ├── CustomCursor.tsx # Difference blend cursor follower
+│       ├── CanvasParticles.tsx # 60FPS background particle grid
+│       ├── CardTilt.tsx     # 3D hover-tracking physics tilt wrapper
+│       ├── Menu.tsx         # SVG morphing liquid curtain overlay menu
+│       ├── Navbar.tsx       # Monospace header with hamburger trigger
+│       ├── ClientShell.tsx  # Central client-side orchestrator
+│       ├── Preloader.tsx    # Greeting counter intro loader
+│       └── sections/        # Layout sections
+│           ├── Hero.tsx         # Slideshow typographic grid & SVG physics
+│           ├── About.tsx        # Scroll text reveal & Milestone timeline
+│           ├── Features.tsx     # 3D Tilt Terminal cards
+│           ├── Projects.tsx     # Horizontal deployments gallery
+│           └── Contact.tsx      # Centered LET'S BUILD. final section
+├── package.json             # Scripts & dependencies
+├── tsconfig.json            # TypeScript configuration
+└── next.config.ts           # Next.js settings
+```
+
+---
+
+## 🚀 Installation & Development
+
+To setup the project locally on your machine:
+
+1. Clone or copy the project folder to your drive.
+2. Open the directory in your terminal.
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+4. Boot the active local development server:
+   ```bash
+   npm run dev
+   ```
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 📦 Build & Production
+
+To bundle and compile the application for production:
+
+1. Compile the routes and types:
+   ```bash
+   npm run build
+   ```
+2. Start the optimized server:
+   ```bash
+   npm start
+   ```
+
+---
+
+## 🖼️ Screenshots
+
+### Home Hero
+`[Home Hero Showcase: Autonomic Node Graph Simulation and Tactical Monospace Logger]`
+
+### Grid Modules (Features)
+`[Grid Modules Card: 3D Holographic Tilt features and Active log drawers]`
+
+### final connection
+`[Final Section: Centered LET'S BUILD header, email button and social anchors]`
+
+---
+
+## 📊 Performance Goal (Lighthouse Target)
+
+- **Performance:** 95+ (utilizes pure CSS marquees, Canvas rendering, and Next.js font/image optimization)
+- **Accessibility:** 98+ (semantic HTML, proper ARIA tags, contrast metrics)
+- **Best Practices:** 100
+- **SEO:** 100 (metadata description, OG meta keys, Twitter cards)
+
+---
+
+## 🌐 Browser Support
+
+- Google Chrome (Latest)
+- Safari (Latest)
+- Mozilla Firefox (Latest)
+- Microsoft Edge (Latest)
+- Opera (Latest)
+
+---
+
+## ☁️ Deployment
+
+### ⚡ Deploy on Vercel
+1. Install Vercel CLI: `npm i -g vercel`
+2. Run `vercel` from the root directory.
+3. Follow the CLI prompts to deploy.
+
+### 🕸️ Deploy on Netlify
+1. Log into your Netlify dashboard.
+2. Select **Import from Git** or drag-and-drop the compiled `.next` / `out` build directory.
+3. Set the Build Command to `npm run build` and Publish Directory to `.next` (or export target `out`).
+
+---
+
+## ✍️ Credits
+
+Designed & Developed by **Shani Kumar**
+
+- **Email:** [shanisaw747@gmail.com](mailto:shanisaw747@gmail.com)
+- **GitHub:** [https://github.com/shanikumar13](https://github.com/shanikumar13)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.

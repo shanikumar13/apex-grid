@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-glow: var(--primary-glow);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card-bg: var(--card-bg);
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-sans: var(--font-space-grotesk), sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
+
+  --animate-marquee: marquee 30s linear infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+:root {
+  /* APEX GRID Cyber Obsidian Design System */
+  --background: #09090b;
+  --foreground: #fafafa;
+  --primary: #f59e0b; /* Amber Cyber Gold */
+  --primary-glow: rgba(245, 158, 11, 0.12);
+  --muted: #71717a; /* zinc-500 */
+  --border: rgba(255, 255, 255, 0.08); /* Thin glowing dividers */
+  --card-bg: rgba(255, 255, 255, 0.02);
+}
+
+:root.light {
+  /* Maintain dark tactical theme universally to keep startup identity intact */
+  --background: #09090b;
+  --foreground: #fafafa;
+  --primary: #f59e0b;
+  --primary-glow: rgba(245, 158, 11, 0.12);
+  --muted: #71717a;
+  --border: rgba(255, 255, 255, 0.08);
+  --card-bg: rgba(255, 255, 255, 0.02);
+}
+
+/* Hide default cursor on desktop devices for mix-blend difference cursor */
+@media (min-width: 768px) {
+  body, a, button, [data-cursor], input, textarea {
+    cursor: none !important;
+  }
+}
+
+/* Smooth Scrolling & Base Styles */
+html {
+  scroll-behavior: auto; /* Handled by Lenis */
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  overflow-x: hidden;
+  font-feature-settings: "ss01" on, "ss02" on, "cv01" on, "cv11" on;
+}
+
+/* Custom Scrollbar matching Cyber/Monospace layout */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Custom Invert Cursor helper */
+.invert-cursor-target {
+  mix-blend-mode: difference;
+}
+
+/* Cybernetic dotted grid texture */
+.cyber-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+/* 3D Perspective and preserved card tilts */
+.perspective-container {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
