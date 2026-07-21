@@ -67,4 +67,14 @@ The design features deep obsidian black backdrops (`#09090b`), ivory white text 
 
 ---
 
-## 📁 Folder Structure
+✍️ Credits
+Designed & Developed by Shani Kumar
+
+Email: 
+shanisaw747@gmail.com
+GitHub: https://github.com/shanikumar13
+📄 License
+This project is licensed under the MIT License. See 
+LICENSE
+ for details.
+ 
