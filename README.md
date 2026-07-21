@@ -104,51 +104,7 @@ Awwwards-Startup/
 
 ---
 
-## 🚀 Installation & Development
 
-To setup the project locally on your machine:
-
-1. Clone or copy the project folder to your drive.
-2. Open the directory in your terminal.
-3. Install the dependencies:
-   ```bash
-   npm install
-   ```
-4. Boot the active local development server:
-   ```bash
-   npm run dev
-   ```
-5. Open [http://localhost:3000](http://localhost:3000) in your browser.
-
----
-
-## 📦 Build & Production
-
-To bundle and compile the application for production:
-
-1. Compile the routes and types:
-   ```bash
-   npm run build
-   ```
-2. Start the optimized server:
-   ```bash
-   npm start
-   ```
-
----
-
-## 🖼️ Screenshots
-
-### Home Hero
-`[Home Hero Showcase: Autonomic Node Graph Simulation and Tactical Monospace Logger]`
-
-### Grid Modules (Features)
-`[Grid Modules Card: 3D Holographic Tilt features and Active log drawers]`
-
-### final connection
-`[Final Section: Centered LET'S BUILD header, email button and social anchors]`
-
----
 
 ## 📊 Performance Goal (Lighthouse Target)
 
@@ -169,19 +125,6 @@ To bundle and compile the application for production:
 
 ---
 
-## ☁️ Deployment
-
-### ⚡ Deploy on Vercel
-1. Install Vercel CLI: `npm i -g vercel`
-2. Run `vercel` from the root directory.
-3. Follow the CLI prompts to deploy.
-
-### 🕸️ Deploy on Netlify
-1. Log into your Netlify dashboard.
-2. Select **Import from Git** or drag-and-drop the compiled `.next` / `out` build directory.
-3. Set the Build Command to `npm run build` and Publish Directory to `.next` (or export target `out`).
-
----
 
 ## ✍️ Credits
 
